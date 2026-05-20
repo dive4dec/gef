@@ -1,0 +1,33 @@
+# JupyterLite core
+jupyterlite-core==0.7.6
+jupyterlab==4.5.7
+notebook==7.5.6
+
+# Extensions
+jupyterlite-ai
+jupyterlab-myst
+jupytextname: xeus-kernels
+channels:
+  - https://prefix.dev/emscripten-forge-4x
+  - https://prefix.dev/conda-forge
+dependencies:
+  - xeus-python
+  - xeus-cpp
+  - numpy
+  - matplotlib
+  - pandas
+  - ipywidgets
+  - jupyterlab-myst
+  - pip:
+      - divewidgets
+litegitpuller
+
+# Kernels
+jupyterlite-xeus
+
+# Publishing
+ghp-import
+
+# Others
+divewidgets
+dive-custom-slideshow

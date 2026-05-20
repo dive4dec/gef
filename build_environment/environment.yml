@@ -1,0 +1,9 @@
+name: jupyterlite-build
+channels:
+  - conda-forge
+dependencies:
+  - python=3.14
+  - micromamba
+  - pip
+  - pip:
+    - -r requirements.txt

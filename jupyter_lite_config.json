@@ -1,0 +1,12 @@
+{
+    "LiteBuildConfig": {
+        "contents": ["content"],
+        "extra_ignore_contents": [
+            "/.ipynb_checkpoints",
+            "/README.md"
+        ]
+    },
+    "XeusAddon": {
+        "environment_file": "xeus_environment/environment.yml"
+    }
+}
